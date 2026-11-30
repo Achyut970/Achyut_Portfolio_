@@ -47,3 +47,14 @@
 .certificate-ey .certificate-seal { background:#292b35; color:#fff; }
 .certificate-ey strong { font-size:clamp(1.05rem,2vw,1.45rem); line-height:1.25; }
 @media (min-width:900px) { .ey-certificates-grid { grid-template-columns:repeat(3,minmax(0,1fr)); } }
+/* Remove decorative circles around profile photo */
+.portrait-placeholder::before,
+.portrait-placeholder::after {
+    display: none !important;
+}
+/* Keep photo caption visible */
+.portrait-photo .portrait-caption {
+    bottom: 75px;
+    z-index: 5;
+    text-align: center;
+}
